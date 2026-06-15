@@ -1,0 +1,2 @@
+# my-editor
+new richEditor
