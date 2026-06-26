@@ -1,0 +1,23 @@
+{
+  "name": "@my-editor/core",
+  "version": "0.0.1",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "prosemirror-model": "^1.22.3",
+    "prosemirror-state": "^1.4.3",
+    "prosemirror-view": "^1.34.3",
+    "prosemirror-transform": "^1.10.2",
+    "prosemirror-schema-basic": "^1.2.3",
+    "prosemirror-history": "^1.4.1",
+    "prosemirror-keymap": "^1.2.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}

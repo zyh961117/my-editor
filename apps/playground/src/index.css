@@ -1,0 +1,21 @@
+.editor {
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  padding: 12px;
+  min-height: 200px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.editor:focus-within {
+  outline: none;
+  border-color: #666;
+}
+
+.ProseMirror {
+  outline: none;
+}
+
+.ProseMirror strong {
+  font-weight: 700;
+}

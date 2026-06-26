@@ -1,0 +1,19 @@
+{
+  "name": "@my-editor/plugin-bold",
+  "version": "0.0.1",
+  "private": true,
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@my-editor/core": "*",
+    "prosemirror-keymap": "^1.2.2",
+    "prosemirror-commands": "^1.6.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.5.4"
+  }
+}
